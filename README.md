@@ -1,6 +1,6 @@
 # Global AI Adoption & Workforce Displacement Index SQL Analytics Project
 
-An end-to-end SQL analytics project built on a star-schema data warehouse to analyse global AI adoption, workforce displacement risk, and productivity impact across countries, industries, and skill categories.
+A SQL analytics project using a relational PostgreSQL database designed to store the AI adoption dataset and support analysis of global AI adoption, workforce displacement risk, and productivity impact across countries, industries, and skill categories.
 
 ## 📋 Table of Contents
 - [Project Overview](#project-overview)
@@ -15,7 +15,7 @@ An end-to-end SQL analytics project built on a star-schema data warehouse to ana
 
 ## Project Overview
 
-This project models and analyses the global impact of AI adoption on the workforce using a star schema — a classic data warehousing pattern that separates transactional facts from descriptive dimensions. The SQL file covers:
+This project models and analyses the global impact of AI adoption on the workforce using a relational PostgreSQL database with a star schema that separates workforce measures from descriptive dimensions. The SQL file covers:
 
 - **Schema Design**: dimension and fact table creation with appropriate primary and foreign keys
 - **Data Quality Checks**: null audits and duplicate-key checks across every table
@@ -469,7 +469,7 @@ LIMIT 10;
 ## Technologies Used
 
 - **SQL (PostgreSQL)**: schema design, data quality checks, and all analytical logic
-- **Star Schema**: data warehousing design pattern for efficient querying
+- **Star Schema**: relational model that groups measures in fact tables and context in dimension tables
 - **Aggregate Functions**: `SUM`, `AVG`, `ROUND` for KPI computation
 - **Common Table Expressions (CTEs)**: `WITH` clauses used throughout for readable, modular analysis
 - **String Formatting**: `TO_CHAR` with number and currency masks for readable output
@@ -501,6 +501,6 @@ global-ai-adoption-workforce-displacement-index/
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/M1deTheAnalyst)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/M1deTheAnalyst)
 
-Built as a SQL data analytics project to demonstrate end-to-end data warehouse design and workforce/AI business intelligence querying in a global labor market context
+Built to demonstrate relational database design, data quality checks, and SQL analysis of global AI adoption and workforce trends.
 
 ---
